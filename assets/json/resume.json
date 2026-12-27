@@ -5,7 +5,7 @@
     "image": "https://zalsader.com/assets/img/prof_pic-480.webp",
     "email": "z@zalsader.com",
     "url": "https://zalsader.com",
-    "summary": "Cloud-native software engineer with 9+ years of experience in distributed systems, storage infra, and backend development. Rook & Ceph expert. Skilled in Kubernetes, Golang, Python, C++, and DevOps tools with a strong academic background and published research.",
+    "summary": "Senior Software Engineer with 11+ years of experience designing and developing distributed systems, cloud-native infrastructure, distributed storage platforms, and backend services. Specialized in Kubernetes, Go, Rook, Ceph, and cloud storage architectures, with hands-on experience building K8s operators, automating multi-cloud infrastructure, and integrating distributed storage systems. Proven technical leadership, including leading engineering teams and delivering upstream contributions to Ceph and DAOS. Master's degree in Computer Science from the University of Waterloo, with published research in cloud computing and parallel systems.",
     "location": {
       "city": "Waterloo",
       "region": "ON",
@@ -31,7 +31,11 @@
       "startDate": "2025-08-18",
       "endDate": "",
       "url": "http://datastax.com/",
-      "highlights": ["Develop and support the Datastax infrastructure using Kubernetes operators and Terraform"]
+      "highlights": [
+        "Designed and developed a K8s Controltower Operator to automate the end-to-end lifecycle of NoSQL databases across AWS, GCP, and Azure, improving reliability by 50% and reducing management costs.",
+        "Introduced frequent comprehensive e2e testing to test database lifecycle operations catching bugs before they reach production",
+        "Automated cloud region provisioning using Terragrunt and Terraform"
+      ]
     },
     {
       "name": "Devzero.io",
@@ -136,7 +140,11 @@
     },
     {
       "name": "COOL: A Cloud-Optimized Structure for MPI Collective Operations",
-      "authors": ["M. Alfatafta", "Z. AlSader", "S. Al-Kiswany"],
+      "authors": [
+        "M. Alfatafta",
+        "Z. AlSader",
+        "S. Al-Kiswany"
+      ],
       "publisher": "IEEE International Conference on Cloud Computing (CLOUD)",
       "releaseDate": "2018-07",
       "url": "https://ieeexplore.ieee.org/document/8457871"
@@ -145,49 +153,61 @@
   "skills": [
     {
       "name": "Programming Languages",
-      "keywords": ["Golang", "Python", "C", "C++", "Ruby", "JavaScript", "TypeScript", "Bash"]
-    },
-    {
-      "name": "Storage Technologies",
-      "keywords": ["Rook", "Ceph", "Amazon S3 API", "Intel DAOS", "Seagate CORTX", "Minio"]
-    },
-    {
-      "name": "Cloud Technologies",
       "keywords": [
-        "AWS",
-        "Kubernetes",
-        "K8s operators",
-        "Kube Builder",
+        "Golang",
+        "Python",
+        "C",
+        "C++",
+        "Ruby",
+        "JavaScript",
+        "TypeScript",
+        "Bash"
+      ]
+    },
+    {
+      "name": "Kubernetes Development",
+      "keywords": [
+        "Kubernetes Operators",
+        "Kubebuilder",
+        "Kubernetes APIs",
         "Kata containers",
-        "OpenFGA",
-        "Tailscale",
-        "Headscale",
         "Terraform",
+        "Terragrunt",
         "Serverless architecture"
       ]
     },
     {
-      "name": "Web Development",
-      "keywords": ["Django", "MongoDB", "OpenAPI", "Protobuf", "Ruby on Rails", "NodeJS", "GraphQL", "PostgresQL"]
-    },
-    {
-      "name": "Systems",
+      "name": "Distributed Storage",
       "keywords": [
-        "linux cluster management",
-        "message-oriented middleware",
-        "distributed and parallel systems",
-        "software-defined networking",
-        "system design and evaluation",
-        "systems security"
+        "Rook",
+        "Ceph",
+        "Amazon S3 API",
+        "Intel DAOS",
+        "Seagate CORTX",
+        "Minio"
       ]
     },
     {
-      "name": "Ops",
-      "keywords": ["git", "gitops", "CI/CD", "Github Actions"]
+      "name": "Devops",
+      "keywords": [
+        "Helm",
+        "ArgoCD",
+        "Gitops",
+        "GitHub Actions"
+      ]
     },
     {
-      "name": "Soft Skills",
-      "keywords": ["Fast learner", "team player", "agile", "deep & fast research", "writing docs", "blog posts", "team management"]
+      "name": "Backend Development",
+      "keywords": [
+        "Django",
+        "MongoDB",
+        "OpenAPI",
+        "Protobuf",
+        "Ruby on Rails",
+        "NodeJS",
+        "GraphQL",
+        "PostgreSQL"
+      ]
     }
   ],
   "projects": [
